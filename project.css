@@ -158,6 +158,25 @@ pre code, pre code {
     object-fit: contain;
 }
 
+.proj-gallery.project14-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.proj-gallery.project14-gallery img,
+.proj-gallery.project14-pitch-gallery img {
+    height: auto;
+    object-fit: contain;
+}
+
+.proj-gallery.project14-pitch-gallery {
+    grid-template-columns: 1fr;
+}
+
+.proj-gallery.project14-pitch-gallery img {
+    max-width: 800px;
+    justify-self: center;
+}
+
 .proj-gallery.project11-code-gallery {
     grid-template-columns: 1fr;
 }
@@ -276,5 +295,9 @@ pre code, pre code {
 
     .proj-gallery img {
         height: 120px;
+    }
+
+    .proj-gallery.project14-gallery {
+        grid-template-columns: 1fr;
     }
 }
